@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Você ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div class="background-anim"></div>
+
+    <main class="card">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+
+        <div id="quiz-box">
+            <h2 id="question-text">Carregando...</h2>
+            <div id="options-container" class="options-grid"></div>
+            <p id="status-msg"></p>
+        </div>
+
+        <div id="surprise-box" class="hidden">
+            <h1>Te amo muito! ❤️</h1>
+            <p id="final-text">Você completou todas as etapas, mas a nossa história está só começando.</p>
+            <button onclick="location.reload()" class="restart-btn">Recomeçar</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

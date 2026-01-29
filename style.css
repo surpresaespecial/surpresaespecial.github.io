@@ -1,0 +1,119 @@
+:root {
+    --primary: #ff4757;
+    --secondary: #2f3542;
+    --glass: rgba(255, 255, 255, 0.9);
+    --bg-gradient: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ff9a9e;
+    background-image: linear-gradient(to top, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+    overflow: hidden;
+}
+
+/* Cartão com efeito de vidro */
+.card {
+    background: var(--glass);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(4px);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.progress-container {
+    width: 100%;
+    background: #eee;
+    height: 8px;
+    border-radius: 5px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: var(--primary);
+    width: 0%;
+    transition: width 0.5s ease;
+}
+
+h2 {
+    color: var(--secondary);
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+    min-height: 60px; /* Evita pulos de layout */
+}
+
+.options-grid {
+    display: grid;
+    gap: 12px;
+}
+
+button {
+    padding: 15px;
+    border: solid 2px var(--secondary);
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: var(--secondary);
+    font-weight: 500;
+}
+
+button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    background: var(--primary);
+    color: white;
+}
+
+/* Estados dos botões */
+button.correct {
+    background: #2ed573 !important;
+    color: white !important;
+}
+
+button.wrong {
+    background: #ff6b81 !important;
+    color: white !important;
+    opacity: 0.6;
+    animation: shake 0.5s;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+/* Animação de erro */
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
+
+.hidden { display: none; }
+
+#surprise-box h1 {
+    color: var(--primary);
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.restart-btn {
+    margin-top: 20px;
+    background: var(--secondary);
+    color: white;
+}
